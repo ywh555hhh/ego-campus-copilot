@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ego Campus Copilot"
+  short_description: "Use ego lite for Outlook, SIS and Canvas"
+  default_prompt: "Use $ego-campus-copilot to check my school email, courses, or personal exam timetable."
